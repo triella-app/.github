@@ -49,6 +49,8 @@ Per al **frontend/web-app**: podeu servir un contenidor que executi un servidor 
 
 La Raspberry Pi 4 fa de servidor central de Triella. El backend ja hi està desplegat. Per desplegar altres projectes:
 
+> **Deploy automàtic (GitHub Actions):** Per configurar deploy automàtic en merge a `main`, consulta **[Deploy amb GitHub Actions + Tailscale](docs/deploy-github-actions.md)**. Els secrets ja estan configurats al backend; només cal copiar-los al nou repo i afegir el workflow.
+
 #### 1. Accedir a la Raspberry Pi per SSH
 
 ```bash
@@ -120,7 +122,7 @@ health-pi: ## Comprovar salut del servei a la Pi
 A part d'aquesta guia, el repositori inclou:
 
 - **Plantilles d'issues i pull requests** — per crear incidències i PRs amb informació estructurada
-- **Workflows de GitHub Actions** — CI, comprovacions de codi, desplegaments
+- **Workflows de GitHub Actions** — CI, comprovacions de codi, desplegaments ([guia deploy automàtic](docs/deploy-github-actions.md))
 - **Polítiques de contribució** — normes per contribuir als projectes Triella
 - **Altres recursos compartits** — fitxers de configuració i documentació
 
